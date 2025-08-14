@@ -1,0 +1,15 @@
+Source: hamonikr-security-utils
+Section: admin
+Priority: optional
+Maintainer: HamoniKR Maintainers <pkg@hamonikr.org>
+Build-Depends: debhelper (>= 9)
+Standards-Version: 3.9.6
+
+Package: hamonikr-security-utils
+Architecture: all
+Depends: python3-openssl,
+         python3-simplejson,
+         python3-systemd
+Description: hamonikr-security-utils
+ This package contains binaries and modules which have security features
+ such as hamonikr-security-logparser, grmpycaller so on.

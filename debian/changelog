@@ -1,0 +1,71 @@
+gooroom-security-utils (4.0.0+grm4u1) unstable; urgency=medium
+
+  [ jongkyung.woo ]
+  * [8e574f16] Rebuild on gooroom-4.0
+
+ -- Gooroom Autobuilder <jenkins@gooroom.kr>  Mon, 11 Mar 2024 20:01:56 +0900
+
+gooroom-security-utils (0.3.7+grm3u1) unstable; urgency=medium
+
+  [ jongkyung.woo ]
+  * [bbb1507a] Rebuild on gooroom-3.0
+
+ -- Gooroom Autobuilder <jenkins@gooroom.kr>  Sun, 05 Dec 2021 16:29:50 +0900
+
+gooroom-security-utils (0.3.7+grm2u1) unstable; urgency=medium
+
+  [ boyeon.choi ]
+  * [9128e724] Added gooroom-security-logparser-wrapper
+
+  [ byunghui.jeun ]
+  * [1b4b216b] Add logparser entry time filter.
+
+ -- Gooroom Autobuilder <jenkins@gooroom.kr>  Fri, 01 Oct 2021 20:10:58 +0900
+
+gooroom-security-utils (0.3.6+grm2u1) unstable; urgency=medium
+
+  [ Haru ]
+  * [03a7ff36] Host language translation.
+
+  [ byunghui.jeun ]
+  * [4e2967f5] Increase Journal Usage Maximum Value.
+  * [7ce843f5] ValueError Handling.
+
+  [ Gooroom Autobuilder ]
+
+ -- Gooroom Autobuilder <jenkins@gooroom.kr>  Thu, 01 Apr 2021 09:57:10 +0900
+
+gooroom-security-utils (0.3.5+grm2u1) unstable; urgency=medium
+
+  [ hmkim ]
+  * [fbc816f3] changed 050006 message of browser
+  * [e95566d4] add alsa-source-ALC in gep filter
+
+  [ Gooroom Autobuilder ]
+
+ -- Gooroom Autobuilder <jenkins@gooroom.kr>  Mon, 15 Feb 2021 12:37:18 +0900
+
+gooroom-security-utils (0.3.4+grm2u1) unstable; urgency=medium
+
+  [ hmkim ]
+  * [6ef20ac3] added GOOROOM-SECURITY-LOGPARSER-NEXT-SEEKTIME file for agent gui
+  * [350d127f] temporary(removing gnome-control-c from IMA detection)
+
+  [ Gooroom Autobuilder ]
+
+ -- Gooroom Autobuilder <jenkins@gooroom.kr>  Wed, 22 Apr 2020 14:19:15 +0900
+
+gooroom-security-utils (0.3.3+grm2u1) unstable; urgency=medium
+
+  [ hmkim ]
+  * [6cbca550] fixed ima text bug
+
+  [ Gooroom Autobuilder ]
+
+ -- Gooroom Autobuilder <jenkins@gooroom.kr>  Tue, 11 Feb 2020 10:37:03 +0900
+
+gooroom-security-utils (0.3.2+grm2u1) unstable; urgency=medium
+
+  * Initial Release
+
+ -- Gooroom Autobuilder <jenkins@gooroom.kr>  Tue, 03 Dec 2019 12:24:50 +0900

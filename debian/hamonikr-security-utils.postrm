@@ -1,0 +1,9 @@
+#!/bin/sh
+set -e
+
+rm /usr/sbin/hamonikr-security-logparser.py || true
+rm /usr/sbin/hamonikr-security-logparser-wrapper || true
+rm /usr/sbin/hamonikr-logparser-seektime-helper || true
+rm /usr/sbin/hamonikr-security-status-vulnerable-helper || true
+
+exit 0

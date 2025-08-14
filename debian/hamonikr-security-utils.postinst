@@ -1,0 +1,8 @@
+#!/bin/sh
+set -e
+cp /usr/lib/hamonikr-security-utils/hamonikr-security-logparser.py /usr/bin/hamonikr-security-logparser.py || true
+cp /usr/lib/hamonikr-security-utils/hamonikr-security-logparser-wrapper /usr/bin/hamonikr-security-logparser || true
+cp /usr/lib/hamonikr-security-utils/hamonikr-logparser-seektime-helper /usr/bin/hamonikr-logparser-seektime-helper || true
+cp /usr/lib/hamonikr-security-utils/hamonikr-security-status-vulnerable-helper /usr/bin/hamonikr-security-status-vulnerable-helper || true
+
+exit 0
